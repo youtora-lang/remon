@@ -1,4 +1,4 @@
-const CACHE_NAME = 'remon-v113';
+const CACHE_NAME = 'remon-v114';
 const ASSETS = [
   './index.html',
   './questions.js',
